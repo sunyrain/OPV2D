@@ -1,5 +1,17 @@
 # OPV-DB device data browser
 
+## GitHub data update
+
+[**Download OPV-DB v2.1.0-rc.1**](datasets/v2.1.0-rc.1/OPV-DB_v2.1.0-rc.1_data.zip) · [Release notes](datasets/v2.1.0-rc.1/) · [Corrections by ID](datasets/v2.1.0-rc.1/pcbm_v2_0_0_review.csv)
+
+**Important for molecular analyses.** The PC70BM and PC71BM acceptor SMILES
+reported in [issue #3](https://github.com/sunyrain/OPV2D/issues/3) are incorrect
+in v2.0.0, including its strict molecular subset. Use the corrected candidate
+above for these structures. It includes 34,506 binary, 2,168 ternary and 1,241
+indoor observations, with both strict binary subsets recomputed.
+
+## Archived v2.0.0 browser
+
 The website presents the published [OPV-DB v2.0.0 dataset](https://doi.org/10.5281/zenodo.23951239).
 
 | Collection | Observations | Source DOIs |

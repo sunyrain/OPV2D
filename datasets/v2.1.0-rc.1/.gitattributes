@@ -1,0 +1,4 @@
+*.zip -text
+*.csv -text
+*.py text eol=lf
+SHA256SUMS.txt text eol=lf
